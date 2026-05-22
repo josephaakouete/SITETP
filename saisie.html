@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Saisie des Notes</title>
+</head>
+<body>
+    <nav>
+    <a href="accueil.html">Accueil</a> 
+    <a href="saisie.html">Saisie</a>
+    <a href="resultat.html">Résultats</a>
+</nav>
+    <div class="container">
+        <h2>Nouvelle Entrée</h2>
+        <form id="noteForm">
+            <div class="form-group">
+                <label>Nom de l'étudiant</label>
+                <input type="text" id="nom" placeholder="Ex: Jean Dupont" required>
+            </div>
+            <div style="display: flex; gap: 20px;">
+                <div class="form-group" style="flex: 1;">
+                    <label>Note Examen 1</label>
+                    <input type="number" id="n1" min="0" max="20" step="0.25" required>
+                </div>
+                <div class="form-group" style="flex: 1;">
+                    <label>Note Examen 2</label>
+                    <input type="number" id="n2" min="0" max="20" step="0.25" required>
+                </div>
+            </div>
+            <button type="submit">Enregistrer l'étudiant</button>
+        </form>
+        <div id="msg" style="margin-top: 20px; text-align: center; font-weight: bold;"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
